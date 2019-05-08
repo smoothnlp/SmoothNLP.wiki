@@ -2,14 +2,15 @@
 > 如果你想成为SmoothNLP的小伙伴或者以为Outside Contributor, 请先自行搜索并学习以下这些Topic来帮助你更好的理解本项目 :)
 
 ## Git
-### 什么是`.gitignore`文件, 它的文件格式是什么? 一般什么样的文件需要写入`.gitignore` ?
+* 什么是`.gitignore`文件, 它的文件格式是什么? 一般什么样的文件需要写入`.gitignore` ?
+* git merge 出现conflict 需要处理些什么? 
 
 ## Python 
-### 什么是python decorator ? 何时该使用?
-### python 原生package
-* datetime (怎样在UTC与localtime转换; mktime,gmtime这些function的作用是?)
+* 什么是python decorator ? 何时该使用?
+* python 原生package
+  * datetime (怎样在UTC与localtime转换; mktime,gmtime这些function的作用是?)
 
 ## Java
-### Abstract Class 与 Interface 的使用区别
-### Maven项目的结构
-#### Pom文件的编写有常规的哪几个部分
+* Abstract Class 与 Interface 的使用区别
+* Maven项目的结构
+  * Pom文件的编写有常规的哪几个部分
