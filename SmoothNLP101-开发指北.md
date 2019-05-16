@@ -14,3 +14,8 @@
 * Abstract Class 与 Interface 的使用区别
 * Maven项目的结构
   * Pom文件的编写有常规的哪几个部分
+
+## Linux
+* linux中: user, group, sudo user 的概念
+* linux中怎样修改文件的owner
+* linux中怎样修改其他user的访问全向(rwx)
