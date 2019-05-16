@@ -9,6 +9,8 @@
 * 什么是python decorator ? 何时该使用?
 * python 原生package
   * datetime (怎样在UTC与localtime转换; mktime,gmtime这些function的作用是?)
+* 什么是global variable? 怎样使用? 
+* 什么是pypi package? setup.py下的核心字段是怎样定义的? 
 
 ## Java
 * Abstract Class 与 Interface 的使用区别
