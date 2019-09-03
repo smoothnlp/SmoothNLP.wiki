@@ -13,6 +13,7 @@
 * 什么是global variable? 怎样使用? 
 * 什么是pypi package? setup.py下的核心字段是怎样定义的? 
 * 什么是decorator? 什么情况下该使用?
+* 关于代码规范, 请严格遵守PEP-8规范, 具体可以看[这里](https://realpython.com/python-pep8/)
 
 ## Java
 * Abstract Class 与 Interface 的使用区别
