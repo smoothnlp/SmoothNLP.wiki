@@ -4,6 +4,7 @@
 ## Git
 * 什么是`.gitignore`文件, 它的文件格式是什么? 一般什么样的文件需要写入`.gitignore` ?
 * git merge 出现 conflict 需要处理些什么? 
+* 怎样提交git pull request
 * git stash 什么时候用? 它的功能是?
 
 ## Python 
