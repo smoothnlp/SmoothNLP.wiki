@@ -24,3 +24,16 @@
 * linux中: user, group, sudo user 的概念
 * linux中怎样修改文件的owner
 * linux中怎样修改其他user的访问全向(rwx)
+
+## NLP
+* 什么是sequence tagging/generation模型? 常见的模型有哪些? 
+* [词性标注](https://github.com/smoothnlp/SmoothNLP/wiki/%E8%AF%8D%E6%80%A7%E6%A0%87%E6%B3%A8%E8%A7%A3%E9%87%8A%E6%96%87%E6%A1%A3)
+* [依存句法分析](https://github.com/smoothnlp/SmoothNLP/wiki/%E4%BE%9D%E5%AD%98%E5%8F%A5%E6%B3%95%E5%88%86%E6%9E%90%E8%A7%A3%E9%87%8A%E6%96%87%E6%A1%A3)
+  - 依存句法树(Dependency Tree) 是怎样定义的?
+  - 依存句法树(Dependency Tree) 任务设计到哪些任务?
+  - 依存句法树(Dependency Tree) 最优解的复杂度? greedy解有哪些?
+* word2vec有哪些常规算法?
+
+## 编码
+* 什么是 `unicode`,`utf-8`,`GBK` ? 及他们之间的关系? 
+
