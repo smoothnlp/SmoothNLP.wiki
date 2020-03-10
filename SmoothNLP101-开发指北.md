@@ -20,6 +20,8 @@
 * Abstract Class 与 Interface 的使用区别
 * Maven项目的结构
   * Pom文件的编写有常规的哪几个部分
+* API请求
+  * GET请求时注意参数的中文乱码问题。URLEncoder.encode(param,"utf-8") 
 
 ## Linux
 * linux中: user, group, sudo user 的概念
