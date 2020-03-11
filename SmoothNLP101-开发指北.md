@@ -40,3 +40,8 @@
 ## 编码
 * 什么是 `unicode`,`utf-8`,`GBK` ? 及他们之间的关系? 
 
+## Docker
+* 怎样撰写Dockerfile?
+* 什么是image? 什么是container? 他们的区别是? 
+* 使用docker有哪些优势
+
